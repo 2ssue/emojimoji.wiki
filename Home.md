@@ -4,6 +4,7 @@
 - [x] `Cmd + Shift + :` shortcut 입력 시 창이 보이게 하기
 - [ ] 기본 이모티콘 (blob/noto emoji) 라이센스 확인하고 가능하면 세팅하기
   - https://www.google.com/get/noto/help/emoji/
+  - https://github.com/googlefonts/noto-emoji
   - https://blobs.gg/
 - [ ] 이모티콘 / GIF 를 드래그 해서 카톡/슬랙에서 보낼 수 있게 하기
   - 슬랙에선 이미 있는 이모티콘일 경우 `:emoji:` 같이 변경되면 좋을 것 같은데 가능할까..?
