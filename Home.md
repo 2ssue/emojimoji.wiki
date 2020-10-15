@@ -13,3 +13,4 @@
 - [ ] 자주 쓰는 이모티콘 보이게 하기?
 - [ ] 커스텀으로 GIF/이미지 넣을 수 있도록 하기
 - [ ] 언제든지(??) shortcut 입력 시 창이 보이게 하기 (백그라운드에서 돌아가는 느낌..?)
+- [ ] [nextron](https://github.com/saltyshiomix/nextron/issues)에 기여해보기
