@@ -7,6 +7,7 @@
   - https://github.com/googlefonts/noto-emoji
   - https://blobs.gg/
 - [ ] 이모티콘 / GIF 를 드래그해서 카톡/슬랙에서 보낼 수 있게 하기
+  - [ ] width를 설정할 수 있게하기?
   - [ ] 더블클릭으로 TEXT 복붙돼도록하기
   - [x] 이미지 드래그 시 TEXT 로 복사되도록 하기?
     - 슬랙에선 `:emoji:` 같이 변경되면 좋을 것 같은데 가능할까..?
