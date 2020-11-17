@@ -2,7 +2,9 @@
 
 # WANT TO DO LIST
 - [x] `Cmd + Shift + :` shortcut 입력 시 창이 보이게 하기
-- [x] 기본 이모티콘 (blob/noto emoji) 라이센스 확인하고 가능하면 세팅하기
+- [ ] 기본 이모티콘 (blob/noto emoji) 라이센스 확인하고 가능하면 세팅하기
+  - [x] blob 세팅하기
+  - [ ] noto emoji 세팅하기
   - https://www.google.com/get/noto/help/emoji/
   - https://github.com/googlefonts/noto-emoji
   - https://blobs.gg/
